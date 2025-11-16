@@ -1,0 +1,5 @@
+{
+  "name": "3D Heat Transfer Simulation",
+  "description": "An interactive 3D simulation of heat transfer in conductors and insulators, ported from a Python/Blender script. Visualize how heat propagates through electron movement or lattice vibrations (phonons). Features a movable hot object to dynamically influence the simulation.",
+  "requestFramePermissions": []
+}
